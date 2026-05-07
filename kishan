@@ -1,0 +1,198 @@
+export default function KishanPremiumWebsite() {
+  return (
+    <div className="bg-[#fffdf5] text-gray-800 font-sans">
+      {/* HERO */}
+      <section className="min-h-screen bg-gradient-to-br from-yellow-100 via-white to-green-100 flex items-center px-6 md:px-16 py-10 overflow-hidden">
+        <div className="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+          <div>
+            <div className="inline-block bg-green-700 text-white px-5 py-2 rounded-full text-sm font-semibold shadow-lg">
+              🌿 100% PURE & NATURAL
+            </div>
+
+            <h1 className="mt-6 text-5xl md:text-7xl font-black leading-tight text-green-800">
+              Kishan <span className="text-yellow-500">Groundnut</span> Oil
+            </h1>
+
+            <p className="mt-6 text-lg md:text-xl text-gray-700 leading-relaxed max-w-xl">
+              Traditional Ghani Extracted Groundnut Oil made with purity,
+              taste and trust directly from Kutch, Gujarat.
+            </p>
+
+            <div className="mt-8 flex flex-wrap gap-4">
+              <a
+                href="https://wa.me/919870061562"
+                target="_blank"
+                className="bg-green-700 hover:bg-green-800 text-white px-8 py-4 rounded-2xl text-lg font-bold shadow-2xl transition-all"
+              >
+                Order on WhatsApp
+              </a>
+
+              <a
+                href="tel:9870061562"
+                className="bg-yellow-500 hover:bg-yellow-600 text-white px-8 py-4 rounded-2xl text-lg font-bold shadow-2xl transition-all"
+              >
+                Call Now
+              </a>
+            </div>
+
+            <div className="mt-10 grid grid-cols-2 md:grid-cols-4 gap-4">
+              {[
+                'Chemical Free',
+                'Healthy Oil',
+                'Fresh Daily',
+                'Pure Taste',
+              ].map((item, i) => (
+                <div
+                  key={i}
+                  className="bg-white rounded-2xl p-4 shadow-lg text-center font-semibold text-green-700"
+                >
+                  {item}
+                </div>
+              ))}
+            </div>
+          </div>
+
+          <div className="relative flex justify-center">
+            <div className="absolute w-80 h-80 bg-yellow-300 rounded-full blur-3xl opacity-40"></div>
+
+            <img
+              src="https://files.catbox.moe/iyl0p9.jpeg"
+              alt="Kishan Oil"
+              className="relative w-full max-w-lg rounded-[40px] shadow-[0_20px_80px_rgba(0,0,0,0.25)] border-8 border-white"
+            />
+          </div>
+        </div>
+      </section>
+
+      {/* PRODUCTS */}
+      <section className="py-24 px-6 md:px-16 bg-white">
+        <div className="max-w-7xl mx-auto">
+          <div className="text-center mb-16">
+            <h2 className="text-5xl font-black text-green-800">
+              Our Premium Products
+            </h2>
+            <p className="mt-4 text-gray-600 text-lg">
+              Healthy cooking starts with pure oil.
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-3 gap-10">
+            {[
+              {
+                size: '1 Litre',
+                price: '₹180',
+              },
+              {
+                size: '5 Litre',
+                price: '₹850',
+              },
+              {
+                size: '15 KG Tin',
+                price: '₹2350',
+              },
+            ].map((product, index) => (
+              <div
+                key={index}
+                className="bg-gradient-to-br from-yellow-50 to-white border border-yellow-100 rounded-[35px] p-10 shadow-2xl hover:-translate-y-2 transition-all duration-300"
+              >
+                <div className="text-center">
+                  <div className="text-3xl font-black text-green-700">
+                    {product.size}
+                  </div>
+
+                  <div className="mt-5 text-5xl font-black text-yellow-500">
+                    {product.price}
+                  </div>
+
+                  <p className="mt-4 text-gray-600">
+                    Fresh & Pure Groundnut Oil
+                  </p>
+
+                  <a
+                    href="https://wa.me/919870061562"
+                    target="_blank"
+                    className="inline-block mt-8 bg-green-700 hover:bg-green-800 text-white px-6 py-3 rounded-2xl font-bold shadow-xl"
+                  >
+                    Buy Now
+                  </a>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* WHY CHOOSE US */}
+      <section className="py-24 bg-gradient-to-r from-green-800 to-green-900 text-white px-6 md:px-16">
+        <div className="max-w-7xl mx-auto">
+          <div className="text-center mb-16">
+            <h2 className="text-5xl font-black">Why People Trust Kishan Oil</h2>
+          </div>
+
+          <div className="grid md:grid-cols-4 gap-8">
+            {[
+              '🌿 100% Natural',
+              '💪 Healthy Lifestyle',
+              '🔥 Rich Aroma & Taste',
+              '🚚 Fast Delivery',
+            ].map((item, i) => (
+              <div
+                key={i}
+                className="bg-white/10 backdrop-blur-lg border border-white/10 rounded-3xl p-8 text-center text-xl font-bold shadow-xl"
+              >
+                {item}
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ABOUT */}
+      <section className="py-24 px-6 md:px-16 bg-[#fffaf0]">
+        <div className="max-w-5xl mx-auto text-center">
+          <h2 className="text-5xl font-black text-green-800 mb-8">
+            About Our Brand
+          </h2>
+
+          <p className="text-lg md:text-xl text-gray-700 leading-loose">
+            Kishan Groundnut Oil is proudly made in Kalitalavdi, Bhuj, Kutch,
+            Gujarat. We focus on delivering pure, traditional and healthy oil
+            directly to families who care about quality and taste.
+          </p>
+        </div>
+      </section>
+
+      {/* CONTACT CTA */}
+      <section className="py-24 px-6 md:px-16 bg-gradient-to-br from-yellow-400 to-yellow-500">
+        <div className="max-w-5xl mx-auto text-center">
+          <h2 className="text-5xl font-black text-green-900">
+            Order Today
+          </h2>
+
+          <p className="mt-5 text-xl text-green-900">
+            Call or WhatsApp us for direct delivery.
+          </p>
+
+          <div className="mt-10 flex flex-wrap justify-center gap-5">
+            <a
+              href="https://wa.me/919870061562"
+              target="_blank"
+              className="bg-green-800 hover:bg-green-900 text-white px-10 py-5 rounded-3xl text-xl font-black shadow-2xl"
+            >
+              WhatsApp: 9870061562
+            </a>
+          </div>
+
+          <div className="mt-10 text-lg font-semibold text-green-900">
+            📍 Kalitalavdi, Bhuj, Kutch, Gujarat
+          </div>
+        </div>
+      </section>
+
+      {/* FOOTER */}
+      <footer className="bg-black text-white py-8 text-center text-sm tracking-wide">
+        © 2026 Kishan Groundnut Oil • Made with ❤️ in Gujarat
+      </footer>
+    </div>
+  );
+}
